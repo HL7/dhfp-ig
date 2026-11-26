@@ -250,7 +250,7 @@ function handleHeaderOrFunction(headerOrFunction, parentObject) {
     if (refAlias && refAlias['$'].value != "" && refFunctionID && refFunctionID['$'].value != "") {
         fhir_headerOrFunction["derivedFrom"] = [ BASE_CANONICAL_PREFIX + refFunctionID['$'].value ];
     }
-    if (refChangeInd) {
+    if (refChangeInd && refChangeInd['$'].value) {
         fhir_headerOrFunction["extension"].push({
             "url": "http://hl7.org/ehrs/uv/ehrsfmr2/StructureDefinition/requirements-change-info",
             "valueCode": refChangeInd['$'].value });
@@ -303,7 +303,7 @@ function handleCriteria(criteria, fhir_parent_req) {
     if (refAlias && refAlias['$'].value != "" && refFunctionID && refFunctionID['$'].value != "") {
         fhir_statement["derivedFrom"] = refFunctionID['$'].value + (refCriteriaID?"#" + refCriteriaID['$'].value:"");
     }
-    if (refChangeInd) {
+    if (refChangeInd && refChangeInd['$'].value) {
         fhir_statement["extension"].push({
             "url": "http://hl7.org/ehrs/uv/ehrsfmr2/StructureDefinition/requirements-change-info",
             "valueCode": refChangeInd['$'].value });
