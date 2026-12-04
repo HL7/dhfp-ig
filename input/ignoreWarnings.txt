@@ -1,6 +1,5 @@
 == Suppressed Messages ==
 # There is no reason for OIDs in this IG
-% could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/fhir-tools-ig/CodeSystem-ig-parameters.html#ig-parameters-auto-oid-root)
 % could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 # Inserted by the publisher
@@ -13,10 +12,6 @@ Reference to deprecated ValueSet http://hl7.org/fhir/ValueSet/jurisdiction|5.0.0
 %FMFLC10%
 %FMFLC12%
 %FMHC007%
-%FMHC005%
-
-# https://chat.fhir.org/#narrow/channel/196008-ig-publishing-requirements/topic/EHR.20product.20family.20issue/near/562294702
-Constraint failed: txt-2: 'The narrative SHALL have some non-whitespace content (htmlChecks())' (defined in http://hl7.org/fhir/StructureDefinition/Narrative)
 
 # Known: In preparation for future QA 
 Constraint failed: GENGRAM: 'Criterion does not match general grammar structure.%
